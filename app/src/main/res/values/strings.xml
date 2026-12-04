@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Game Booster</string>
+
+    <string name="ram_title">RAM অবস্থা</string>
+    <string name="ram_free">ফ্রি RAM: %1$s</string>
+    <string name="ram_total">মোট RAM: %1$s</string>
+
+    <string name="boost_button">RAM বুস্ট</string>
+    <string name="boost_launch_button">বুস্ট করে গেম চালু</string>
+    <string name="ff_lock_button">FF Lock চালু করে গেম খেলো</string>
+    <string name="dnd_button_off">নোটিফিকেশন ব্লক: বন্ধ</string>
+    <string name="dnd_button_on">নোটিফিকেশন ব্লক: চালু</string>
+    <string name="dnd_button_no_permission">নোটিফিকেশন ব্লক: অনুমতি নেই</string>
+    <string name="swipe_guide_button">সোয়াইপ লক গাইড</string>
+    <string name="sensitivity_button">সেন্সিটিভিটি বের করো</string>
+
+    <string name="sensitivity_card_title">প্রস্তাবিত সেন্সিটিভিটি</string>
+    <string name="sensitivity_disclaimer">এটা আনুমানিক শুরুর পয়েন্ট, FF Settings-এ নিজে বসাও।</string>
+
+    <string name="profile_name_hint">প্রোফাইলের নাম লেখো</string>
+    <string name="save_profile_button">প্রোফাইল সেভ</string>
+
+    <string name="aim_trainer_button">Aim ট্রেনার</string>
+    <string name="ping_button">Ping চেক</string>
+    <string name="saved_profiles_button">সেভ করা প্রোফাইল</string>
+    <string name="log_title">লগ</string>
+
+    <string name="aim_status">রাউন্ড %1$d / %2$d</string>
+    <string name="aim_result_title">ট্রেনার ফলাফল</string>
+    <string name="aim_disclaimer">এই ট্রেনার অ্যাপের নিজস্ব স্কেলে মাপে, আসল Free Fire ইঞ্জিনে নয়।</string>
+    <string name="apply_button">প্রয়োগ করো</string>
+    <string name="play_again_button">আবার খেলো</string>
+
+    <string name="ping_checking">Ping চেক হচ্ছে…</string>
+    <string name="ping_disclaimer">এটা পাবলিক সার্ভারে (1.1.1.1) মাপা, Free Fire সার্ভারের সঠিক পিং নয়।</string>
+    <string name="ping_result_format">গড় Ping: %1$s ms\nJitter: %2$s ms\nPacket loss: %3$d%%\nফলাফল: %4$s</string>
+    <string name="ping_verdict_good">ভালো</string>
+    <string name="ping_verdict_ok">মোটামুটি</string>
+    <string name="ping_verdict_bad">খারাপ</string>
+    <string name="ping_no_connection">সংযোগ পাওয়া যায়নি</string>
+
+    <string name="swipe_guide_title">Screen Pinning গাইড</string>
+    <string name="swipe_guide_body">১) সেটিংসে Screen pinning চালু করো। আনপিনের সময় PIN চাওয়া অপশন চালু রাখা ভালো।\n\n২) Free Fire খুলে লবিতে থাকো।\n\n৩) Recent Apps খুলে Free Fire কার্ডের আইকনে ট্যাপ করে Pin দাও।\n\nআনপিনের নিয়ম:\n• জেসচার নেভিগেশনে নিচ থেকে টেনে ধরে রাখো।\n• ৩-বাটন নেভিগেশনে Back + Overview একসাথে চাপো।\n\nমনে রেখো:\n• গেম বন্ধ করে আবার খুললে আবার পিন করতে হয়।\n• ফোনভেদে মেনু আলাদা হতে পারে।\n• কল এলে কল স্ক্রিন দখল করতে পারে।</string>
+    <string name="open_settings">সেটিং খোলো</string>
+    <string name="close">বন্ধ করো</string>
+
+    <string name="load">লোড করো</string>
+    <string name="delete">ডিলিট</string>
+    <string name="profile_list_title">সেভ করা প্রোফাইল</string>
+    <string name="profile_detail_title">প্রোফাইলের বিস্তারিত</string>
+    <string name="profile_empty">কোনো সেভ করা প্রোফাইল নেই।</string>
+
+    <string name="dnd_permission_title">অনুমতি দাও</string>
+    <string name="dnd_permission_body">নোটিফিকেশন ব্লক চালু করতে নোটিফিকেশন পলিসি অ্যাক্সেস অনুমতি দাও।</string>
+    <string name="grant_permission">অনুমতি দাও</string>
+    <string name="cancel">বাতিল</string>
+
+    <string name="toast_boost_sent">ব্যাকগ্রাউন্ড অ্যাপে বন্ধের অনুরোধ পাঠানো হয়েছে। ফ্রি RAM বৃদ্ধির পরিমাণ (আনুমানিক): %1$s</string>
+    <string name="toast_no_ff">Free Fire পাওয়া যায়নি। ইনস্টল আছে কি না দেখো।</string>
+    <string name="toast_enter_name">প্রোফাইলের নাম লেখো।</string>
+    <string name="toast_calc_first">আগে সেন্সিটিভিটি বের করো।</string>
+    <string name="toast_profile_saved">প্রোফাইল সেভ হয়েছে: %1$s</string>
+    <string name="toast_no_profiles">কোনো সেভ করা প্রোফাইল নেই।</string>
+    <string name="toast_profile_loaded">প্রোফাইল লোড হয়েছে: %1$s</string>
+    <string name="toast_profile_deleted">প্রোফাইল ডিলিট হয়েছে।</string>
+    <string name="toast_scale_applied">স্কেল প্রয়োগ হয়েছে: %1$.2f</string>
+    <string name="toast_gyro_yes">Gyroscope পাওয়া গেছে।</string>
+    <string name="toast_gyro_no">Gyroscope পাওয়া যায়নি।</string>
+
+    <string name="log_boost_start">বুস্ট শুরু…</string>
+    <string name="log_boost_sent">ব্যাকগ্রাউন্ড অ্যাপে বন্ধের অনুরোধ পাঠানো হয়েছে। সংখ্যা: %1$d</string>
+    <string name="log_ff_not_found">Free Fire প্যাকেজ পাওয়া যায়নি।</string>
+    <string name="log_ff_launched">Free Fire চালু করা হয়েছে।</string>
+    <string name="log_pin_reminder">এবার Recent Apps থেকে Free Fire পিন করো।</string>
+    <string name="log_sensitivity_done">সেন্সিটিভিটি হিসাব শেষ।</string>
+    <string name="log_ping_start">Ping চেক শুরু…</string>
+    <string name="log_dnd_on">নোটিফিকেশন ব্লক চালু হয়েছে।</string>
+    <string name="log_dnd_off">নোটিফিকেশন ব্লক বন্ধ হয়েছে। আগের ফিল্টার ফিরিয়ে দেওয়া হয়েছে।</string>
+    <string name="log_scale_applied">Aim ট্রেনার স্কেল প্রয়োগ হয়েছে: %1$.2f</string>
+
+    <string name="aim_result_format">হিট: %1$d / %2$d\nগড় সময়: %3$d ms\nগড় অনুপাত: %4$s%%\nফলাফল: %5$s\nপ্রস্তাবিত স্কেল: %6$.2f</string>
+    <string name="aim_verdict_overshoot">ওভারশুট (বেশি টেনেছ)</string>
+    <string name="aim_verdict_undershoot">আন্ডারশুট (কম টেনেছ)</string>
+    <string name="aim_verdict_ok">ঠিক আছে</string>
+
+    <string name="profile_detail_format">নাম: %1$s\nতারিখ: %2$s\n\n%3$s</string>
+    <string name="sensitivity_values">General: %1$d\nRed Dot: %2$d\n2x: %3$d\n4x: %4$d\nSniper: %5$d\nFree Look: %6$d\nGyro: %7$d</string>
+    <string name="dnd_error">নোটিফিকেশন সেটিং পরিবর্তন করা যায়নি।</string>
+    <string name="log_launcher_unknown">ডিফল্ট হোম লঞ্চার শনাক্ত করা যায়নি; নিরাপত্তার জন্য বুস্টের অনুরোধ পাঠানো হয়নি।</string>
+</resources>
